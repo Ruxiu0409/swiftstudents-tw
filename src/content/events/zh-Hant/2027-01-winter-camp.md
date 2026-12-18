@@ -1,5 +1,5 @@
 ---
-title: "Asia Student App Challenge Camp"
+title: "Swift Students Taiwan Camp 2027"
 date: 2027-01-26
 endDate: 2027-01-28
 location: "逢甲大學蘋果區教育培訓中心"
