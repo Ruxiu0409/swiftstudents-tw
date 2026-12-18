@@ -56,7 +56,7 @@ Anyone aged 13 or older can join. You don't need to be a student.
 | 12:00 – 13:30 | Lunch (on your own) |
 | 13:30 – 14:00 | Ceremony seating |
 | 14:00 – 16:30 | Project showcase<br><small>A joint session with the Asia Student App Challenge: everyone presents together</small> |
-| 16:30 – 17:00 | Awards |
+| 16:30 – 17:00 | Awards<br><small>Awards for the Asia Student App Challenge</small> |
 | 17:00 – 17:30 | Closing, survey, group photo |
 
 ## ![](/camps/asac/ww.support.webp) Good to know

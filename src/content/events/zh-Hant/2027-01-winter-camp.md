@@ -56,7 +56,7 @@ tags: ["營隊"]
 | 12:00 – 13:30 | 午餐（自理） |
 | 13:30 – 14:00 | 典禮入場 |
 | 14:00 – 16:30 | 成果發表<br><small>與 Asia Student App Challenge 的交流會，一起發表作品</small> |
-| 16:30 – 17:00 | 頒獎典禮 |
+| 16:30 – 17:00 | 頒獎典禮<br><small>頒發 Asia Student App Challenge 的獎項</small> |
 | 17:00 – 17:30 | 閉幕、問卷、大合照 |
 
 ## ![](/camps/asac/ww.support.webp) 注意事項
