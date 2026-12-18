@@ -21,7 +21,7 @@ tags: ["營隊"]
 | 14:35 – 15:25 | 主題講座＋Q&A |
 | 15:35 – 16:30 | 主題講座＋Q&A |
 | 16:30 – 18:00 | 動手做 Workshop：Local LLM on Mac |
-| 18:00 – 18:15 | Day 2 實作說明 |
+| 18:00 – 18:15 | Day 2 Workshop 與實作說明 |
 
 ## ![](/camps/asac/ww.checkins.webp) Day 2｜1 月 27 日（三）Exchange Workshop
 
@@ -29,7 +29,7 @@ tags: ["營隊"]
 | --- | --- |
 | 09:30 – 10:00 | 開放入場、簽到 |
 | 10:00 – 10:15 | 當日安排說明 |
-| 10:15 – 12:00 | Exchange Workshop：自由實作，可找助教或顧問諮詢 |
+| 10:15 – 12:00 | Workshop：Apple Vision Pro |
 | 12:00 – 13:30 | 午餐（自理） |
 | 13:30 – 17:45 | Exchange Workshop：自由實作，可找助教或顧問諮詢 |
 | 17:45 – 18:00 | 進度分享、確認 Day 3 發表名單與順序 |

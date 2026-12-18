@@ -29,7 +29,7 @@ Three days of talks, hands-on building, and a final showcase — turn your idea 
 | --- | --- |
 | 09:30 – 10:00 | Doors open, check-in |
 | 10:00 – 10:15 | Plan for the day |
-| 10:15 – 12:00 | Exchange Workshop: open building time, with mentors on hand |
+| 10:15 – 12:00 | Workshop: Apple Vision Pro |
 | 12:00 – 13:30 | Lunch (on your own) |
 | 13:30 – 17:45 | Exchange Workshop: open building time, with mentors on hand |
 | 17:45 – 18:00 | Progress sharing, confirm Day 3 showcase lineup |
