@@ -19,7 +19,6 @@ Three days of talks, hands-on building, and a final showcase — turn your idea 
 | 13:00 – 13:15 | Opening: welcome, house rules, overview of the three days |
 | 13:15 – 14:10 | Featured talk + Q&A |
 | 14:10 – 15:05 | Featured talk + Q&A |
-| 15:05 – 15:20 | Break |
 | 15:20 – 16:15 | Featured talk + Q&A |
 | 16:15 – 17:45 | Hands-on workshop: Local LLM on Mac |
 | 17:45 – 18:00 | Day 2 briefing |
