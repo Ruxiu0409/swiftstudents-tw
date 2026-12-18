@@ -5,6 +5,7 @@ endDate: 2027-01-28
 location: "逢甲大學蘋果區教育培訓中心"
 summary: "三天的 iOS 開發實體工作坊：講者分享、動手做 Workshop、Build & Exchange 實作日，最後一天上台發表成果。"
 registerUrl: "https://luma.com/0e5i8mmm"
+image: "/events/2027-01-winter-camp.jpg"
 artwork: "asac-tw"
 tags: ["營隊"]
 ---
