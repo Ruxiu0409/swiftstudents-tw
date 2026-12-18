@@ -41,7 +41,7 @@ Anyone aged 13 or older can join. You don't need to be a student.
 | --- | --- |
 | 09:30 – 10:00 | Doors open, check-in |
 | 10:00 – 10:15 | Day 2 opening |
-| 10:15 – 12:00 | Workshop: Apple Vision Pro |
+| 10:15 – 12:00 | Building spatial computing for Vision Pro with AI. How do you get an agent to understand what you want? |
 | 12:00 – 13:30 | Lunch (on your own) |
 | 13:30 – 17:45 | Build &amp; Exchange: open building time, with mentors on hand |
 | 17:45 – 18:00 | Confirm Day 3 showcase lineup |
