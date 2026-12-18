@@ -53,3 +53,11 @@ Three days of talks, hands-on building, and a final showcase — turn your idea 
 - Meals are not provided on any day. Bring cash to order food on site, or buy your own.
 - Accommodation is not provided. If you're coming from out of town, please arrange your own; contact the organizers if you need help.
 - If you're under 18 and need meals or accommodation arranged, contact the organizers.
+
+## Questions?
+
+For any questions, contact us at [ruxiu0409@mail.iosclub.tw](mailto:ruxiu0409@mail.iosclub.tw).
+
+<small>The images and assets used on this site were hand-drawn, with iPad and Apple Pencil.</small>
+
+<small>iPhone, iPad, Mac, Swift, Xcode, Swift Playground, Swift Student Challenge, and the Apple Logo are trademarks of Apple Inc., registered in the U.S. and other countries and regions.</small>

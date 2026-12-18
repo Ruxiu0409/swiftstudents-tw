@@ -53,3 +53,11 @@ tags: ["營隊"]
 - 三天皆不供餐，請自備零錢現場訂餐或自行購買。
 - 不提供住宿，外地的同學請自行安排，若需要協助，請聯絡主辦單位。
 - 未成年的同學如果需要安排餐食或住宿，可以聯絡主辦單位。
+
+## 有問題嗎？
+
+有任何問題，請寄信到 [ruxiu0409@mail.iosclub.tw](mailto:ruxiu0409@mail.iosclub.tw)。
+
+<small>本網站的圖片和素材都是用 iPad 和 Apple Pencil 手繪的。</small>
+
+<small>iPhone、iPad、Mac、Swift、Xcode、Swift Playground、Swift Student Challenge 和 Apple 標誌是 Apple Inc. 在美國及其他國家和地區的註冊商標。</small>

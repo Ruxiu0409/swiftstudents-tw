@@ -32,5 +32,7 @@ const { Content } = await render(Astro.props.entry);
   /* Secondary line inside a cell: `main text<br><small>note</small>` */
   .prose :global(td small) { display: block; margin-top: 0.2rem; font-size: 0.9em; color: var(--color-text-muted); }
   .prose :global(td br:has(+ small)) { display: none; }
+  /* Fine print under the last section */
+  .prose :global(p > small) { display: block; margin-top: var(--space-3); color: var(--color-text-muted); }
   .prose :global(td:first-child) { white-space: nowrap; font-variant-numeric: tabular-nums; color: var(--color-text-muted); }
 </style>
