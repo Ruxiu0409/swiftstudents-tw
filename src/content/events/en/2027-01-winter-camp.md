@@ -4,7 +4,7 @@ date: 2027-01-26
 endDate: 2027-01-28
 location: "Apple Regional Training Center"
 summary: "A three-day in-person iOS workshop: talks, a hands-on workshop, an Exchange Workshop build day, and a final showcase."
-registerUrl: "https://luma.com/9yffmtpm"
+registerUrl: "https://luma.com/0e5i8mmm"
 artwork: "asac-tw"
 tags: ["Camp"]
 ---
