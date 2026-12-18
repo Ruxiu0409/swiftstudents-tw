@@ -10,9 +10,7 @@ artwork: "asac-tw"
 tags: ["營隊"]
 ---
 
-三天從聽講、動手做到上台發表，和來自各校的同學一起把點子做成 App。
-
-希望這三天，能讓更多人的作品被 Swift Student Challenge 看見。
+三天從聽講、動手做到上台發表，和來自各校的同學一起把點子做成 App，讓更多人的作品被 Swift Student Challenge 看見。
 
 ## ![](/camps/asac/ww.graduationcap.webp) 參加對象
 
