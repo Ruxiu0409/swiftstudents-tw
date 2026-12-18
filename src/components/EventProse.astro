@@ -32,6 +32,8 @@ const { Content } = await render(Astro.props.entry);
   /* Secondary line inside a cell: `main text<br><small>note</small>` */
   .prose :global(td small) { display: block; margin-top: 0.2rem; font-size: 0.9em; color: var(--color-text-muted); }
   .prose :global(td br:has(+ small)) { display: none; }
+  /* Inline Vision Pro mark in front of sessions that use the headset */
+  .prose :global(svg.avp) { display: inline-block; width: 1.5em; height: auto; vertical-align: -0.12em; margin-right: 0.15em; }
   /* Fine print under the last section */
   .prose :global(p > small) { display: block; margin-top: var(--space-3); color: var(--color-text-muted); }
   .prose :global(td:first-child) { white-space: nowrap; font-variant-numeric: tabular-nums; color: var(--color-text-muted); }

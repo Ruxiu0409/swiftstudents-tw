@@ -42,18 +42,18 @@ tags: ["營隊"]
 | --- | --- |
 | 09:30 – 10:00 | 開放入場、簽到 |
 | 10:00 – 10:15 | 第二天開場 |
-| 10:15 – 12:00 | ᯅ AI 實作 Vision Pro 空間運算，要怎麼讓 Agent 聽懂你想做什麼？ |
+| 10:15 – 12:00 | <svg class="avp" viewBox="0 0 26 16" role="img" aria-label="Apple Vision Pro"><path d="M5 2h16a3.5 3.5 0 0 1 3.5 3.5v3c0 3-1.5 5.5-4.5 5.5-2.5 0-3.6-1.3-4.6-2.6-.7-.9-1.3-1.6-2.4-1.6s-1.7.7-2.4 1.6C9.6 12.7 8.5 14 6 14c-3 0-4.5-2.5-4.5-5.5v-3A3.5 3.5 0 0 1 5 2z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg> AI 實作 Vision Pro 空間運算，要怎麼讓 Agent 聽懂你想做什麼？ |
 | 12:00 – 13:30 | 午餐（自理） |
 | 13:30 – 17:45 | Build &amp; Exchange：自由實作，可找助教或顧問諮詢 |
 | 17:45 – 18:00 | 確認 Day 3 發表名單與順序 |
-| 18:00 – 20:30 | 場地開放，可留下來繼續做（自由參加，晚餐自理，最晚到 20:30）<br><small>ᯅ 可預約 Apple Vision Pro，體驗或安裝、測試自己的專案</small> |
+| 18:00 – 20:30 | 場地開放，可留下來繼續做（自由參加，晚餐自理，最晚到 20:30）<br><small><svg class="avp" viewBox="0 0 26 16" role="img" aria-label="Apple Vision Pro"><path d="M5 2h16a3.5 3.5 0 0 1 3.5 3.5v3c0 3-1.5 5.5-4.5 5.5-2.5 0-3.6-1.3-4.6-2.6-.7-.9-1.3-1.6-2.4-1.6s-1.7.7-2.4 1.6C9.6 12.7 8.5 14 6 14c-3 0-4.5-2.5-4.5-5.5v-3A3.5 3.5 0 0 1 5 2z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg> 可預約 Apple Vision Pro，體驗或安裝、測試自己的專案</small> |
 
 ## ![](/camps/asac/ww.celebration.webp) Day 3｜1 月 28 日（四）成果發表
 
 | 時間 | 內容 |
 | --- | --- |
 | 09:00 – 09:30 | 開放入場、簽到 |
-| 09:30 – 12:00 | 發表彩排、自由實作<br><small>ᯅ 可預約 Apple Vision Pro，體驗或安裝、測試自己的專案</small> |
+| 09:30 – 12:00 | 發表彩排、自由實作<br><small><svg class="avp" viewBox="0 0 26 16" role="img" aria-label="Apple Vision Pro"><path d="M5 2h16a3.5 3.5 0 0 1 3.5 3.5v3c0 3-1.5 5.5-4.5 5.5-2.5 0-3.6-1.3-4.6-2.6-.7-.9-1.3-1.6-2.4-1.6s-1.7.7-2.4 1.6C9.6 12.7 8.5 14 6 14c-3 0-4.5-2.5-4.5-5.5v-3A3.5 3.5 0 0 1 5 2z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg> 可預約 Apple Vision Pro，體驗或安裝、測試自己的專案</small> |
 | 12:00 – 13:30 | 午餐（自理） |
 | 13:30 – 14:00 | 典禮入場 |
 | 14:00 – 16:30 | 成果發表<br><small>與 Asia Student App Challenge 的交流會，一起發表作品</small> |
