@@ -1,5 +1,5 @@
 ---
-title: "Asia Student App Challenge Winter Camp"
+title: "Asia Student App Challenge Camp"
 date: 2027-01-26
 endDate: 2027-01-28
 location: "Apple Regional Training Center"
