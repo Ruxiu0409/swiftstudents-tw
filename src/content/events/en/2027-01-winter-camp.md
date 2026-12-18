@@ -31,10 +31,9 @@ Three days of talks, hands-on building, and a final showcase — turn your idea 
 | 10:00 – 10:15 | Plan for the day |
 | 10:15 – 12:00 | Exchange Workshop: open building time, with mentors on hand |
 | 12:00 – 13:30 | Lunch (on your own) |
-| 13:30 – 18:00 | Exchange Workshop: open building time, with mentors on hand |
-| 18:00 – 19:00 | Dinner (on your own) |
-| 19:00 – 21:00 | Evening building session |
-| 21:00 – 21:30 | Progress sharing (optional), confirm Day 3 showcase lineup |
+| 13:30 – 17:45 | Exchange Workshop: open building time, with mentors on hand |
+| 17:45 – 18:00 | Progress sharing, confirm Day 3 showcase lineup |
+| 18:00 – 21:00 | Venue stays open for anyone who wants to keep building (optional; dinner on your own; closes at 21:00) |
 
 ## ![](/camps/asac/ww.celebration.webp) Day 3 · Thu, Jan 28 — Showcase
 
