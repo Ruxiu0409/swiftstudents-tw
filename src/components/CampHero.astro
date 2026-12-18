@@ -28,9 +28,9 @@ const art = '/camps/asac';
   <img class="hero__rocket" src={`${art}/ww.hero.rocket.webp`} alt="" aria-hidden="true" width="1920" height="1080" loading="lazy" />
 </div>
 <style>
-  .hero { text-align: center; max-width: 560px; margin-inline: auto; }
+  .hero { text-align: center; max-width: 720px; margin-inline: auto; }
   /* Same composition as appchallenge.asia: logo on top, globe behind it, Taipei 101 leaning in from the left. */
-  .hero__art { position: relative; width: 80%; aspect-ratio: 556 / 460; margin-inline: auto; }
+  .hero__art { position: relative; width: min(80%, 448px); aspect-ratio: 556 / 460; margin-inline: auto; }
   .hero__logo { position: absolute; z-index: 3; inset: 0 auto auto 0; width: 100%; height: auto; }
   .hero__globe { position: absolute; z-index: 1; width: 50%; right: 0; top: 4%; transform: rotate(-8deg); }
   .hero__accessory { position: absolute; z-index: 2; width: 30%; left: -20%; bottom: 5%; transform: rotate(-15deg); }
@@ -38,10 +38,10 @@ const art = '/camps/asac';
   @media (max-width: 480px) { .hero__accessory { left: -12%; } }
   .hero__title {
     margin-top: var(--space-3);
-    font-size: clamp(1.75rem, 6vw, 2.5rem); font-weight: 700; letter-spacing: -0.02em;
+    font-size: clamp(1.75rem, 6vw, 2.5rem); font-weight: 700; letter-spacing: -0.02em; text-wrap: balance;
   }
   .hero__summary { margin-top: var(--space-2); color: var(--color-text-muted); }
   .hero__cta { margin-top: var(--space-3); }
   .hero__meta { margin-top: 0.5rem; font-size: var(--fs-small); font-weight: 600; }
-  .hero__rocket { width: 100%; height: auto; margin-top: var(--space-2); }
+  .hero__rocket { display: block; width: 100%; max-width: 560px; height: auto; margin: var(--space-2) auto 0; }
 </style>
