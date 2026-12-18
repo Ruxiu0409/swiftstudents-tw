@@ -19,7 +19,7 @@ Anyone aged 13 or older can join. You don't need to be a student.
 
 - Dates: Tuesday, January 26 to Thursday, January 28, 2027
 - Venue: Apple Regional Training Center, Feng Chia University (No. 100, Wenhua Rd., Xitun District, Taichung)
-- Cost: NT$500 for students, NT$800 for adults. iOS Club members get NT$100 off.
+- Cost: NT$500 for students, NT$1,000 for adults. iOS Club members get NT$100 off.
 - Registration: Fill in the form on the [Luma event page](https://luma.com/0e5i8mmm). The organizers review each application before confirming your spot.
 
 ## ![](/camps/asac/ww.kickoff.webp) Day 1 · Tue, Jan 26 — Talks & Workshop
