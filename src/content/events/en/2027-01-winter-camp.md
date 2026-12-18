@@ -16,12 +16,12 @@ Three days of talks, hands-on building, and a final showcase — turn your idea 
 | Time | Session |
 | --- | --- |
 | 12:00 – 13:00 | Doors open, check-in |
-| 13:00 – 13:15 | Opening: welcome, house rules, overview of the three days |
-| 13:15 – 14:10 | Featured talk + Q&A |
-| 14:20 – 15:15 | Featured talk + Q&A |
-| 15:20 – 16:15 | Featured talk + Q&A |
-| 16:15 – 17:45 | Hands-on workshop: Local LLM on Mac |
-| 17:45 – 18:00 | Day 2 briefing |
+| 13:00 – 13:30 | Opening: welcome, house rules, overview of the three days |
+| 13:30 – 14:25 | Featured talk + Q&A |
+| 14:35 – 15:30 | Featured talk + Q&A |
+| 15:35 – 16:30 | Featured talk + Q&A |
+| 16:30 – 18:00 | Hands-on workshop: Local LLM on Mac |
+| 18:00 – 18:15 | Day 2 briefing |
 
 ## ![](/camps/asac/ww.checkins.webp) Day 2 · Wed, Jan 27 — Exchange Workshop
 
