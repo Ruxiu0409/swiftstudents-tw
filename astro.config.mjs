@@ -11,6 +11,9 @@ export default defineConfig({
     // Winner pages moved from /winners/<year>-<name> to /winners/<year>/<name>.
     '/winners/2024-lin-kai-yu': '/winners/2024/lin-kai-yu',
     '/en/winners/2024-lin-kai-yu': '/en/winners/2024/lin-kai-yu',
+    // The 2027 camp lives on the camps page only.
+    '/events/2027-01-winter-camp': '/camps',
+    '/en/events/2027-01-winter-camp': '/en/camps',
   },
   i18n: {
     defaultLocale: 'zh-Hant',

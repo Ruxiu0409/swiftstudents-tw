@@ -1,10 +1,10 @@
 ---
 import EventDetailContent from '../../components/pages/EventDetailContent.astro';
-import { getEventsByLang, eventSlug } from '../../lib/events';
+import { getEventsByLang, eventSlug, hasOwnPage } from '../../lib/events';
 
 export async function getStaticPaths() {
   const events = await getEventsByLang('zh-Hant');
-  return events.map((entry) => ({ params: { slug: eventSlug(entry) }, props: { entry } }));
+  return events.filter(hasOwnPage).map((entry) => ({ params: { slug: eventSlug(entry) }, props: { entry } }));
 }
 
 const { entry } = Astro.props;
