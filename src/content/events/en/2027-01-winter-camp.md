@@ -40,7 +40,7 @@ Three days of talks, hands-on building, and a final showcase — turn your idea 
 | Time | Session |
 | --- | --- |
 | 09:00 – 09:30 | Doors open, check-in |
-| 09:30 – 12:00 | Final polish, rehearsals, tech checks. Apple Vision Pro sessions can be booked to try the device or to install and test your own project |
+| 09:30 – 12:00 | Rehearsals. Apple Vision Pro sessions can be booked to try the device or to install and test your own project |
 | 12:00 – 13:30 | Lunch (on your own) |
 | 13:30 – 14:00 | Ceremony seating |
 | 14:00 – 16:30 | Project showcase |
