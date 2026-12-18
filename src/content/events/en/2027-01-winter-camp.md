@@ -24,7 +24,7 @@ Three days of talks, hands-on building, and a final showcase — turn your idea 
 | 15:05 – 15:20 | Break |
 | 15:20 – 16:00 | Featured talk |
 | 16:00 – 16:15 | Q&A |
-| 16:15 – 17:45 | Hands-on workshop (topic TBA) |
+| 16:15 – 17:45 | Hands-on workshop: Local LLM on Mac |
 | 17:45 – 18:00 | Day 2 briefing |
 
 ## ![](/camps/asac/ww.checkins.webp) Day 2 · Wed, Jan 27 — Exchange Workshop
