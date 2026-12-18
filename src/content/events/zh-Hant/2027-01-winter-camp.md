@@ -3,7 +3,7 @@ title: "Swift Students Taiwan Camp 2027"
 date: 2027-01-26
 endDate: 2027-01-28
 location: "逢甲大學蘋果區教育培訓中心"
-summary: "三天的 iOS 開發實體工作坊：講者分享、動手做 Workshop、Exchange Workshop 實作日，最後一天上台發表成果。"
+summary: "三天的 iOS 開發實體工作坊：講者分享、動手做 Workshop、Build & Exchange 實作日，最後一天上台發表成果。"
 registerUrl: "https://luma.com/0e5i8mmm"
 artwork: "asac-tw"
 tags: ["營隊"]
@@ -24,7 +24,7 @@ tags: ["營隊"]
 | 17:15 – 18:00 | 動手做 Workshop：一張照片變 3D |
 | 18:00 – 18:15 | Day 2 Workshop 與實作說明 |
 
-## ![](/camps/asac/ww.checkins.webp) Day 2｜1 月 27 日（三）Exchange Workshop
+## ![](/camps/asac/ww.checkins.webp) Day 2｜1 月 27 日（三）Build &amp; Exchange
 
 | 時間 | 內容 |
 | --- | --- |
@@ -32,7 +32,7 @@ tags: ["營隊"]
 | 10:00 – 10:15 | 第二天開場 |
 | 10:15 – 12:00 | Workshop：Apple Vision Pro |
 | 12:00 – 13:30 | 午餐（自理） |
-| 13:30 – 17:45 | Exchange Workshop：自由實作，可找助教或顧問諮詢 |
+| 13:30 – 17:45 | Build &amp; Exchange：自由實作，可找助教或顧問諮詢 |
 | 17:45 – 18:00 | 確認 Day 3 發表名單與順序 |
 | 18:00 – 20:30 | 場地開放，可留下來繼續做（自由參加，晚餐自理，最晚到 20:30）<br><small>可預約 Apple Vision Pro，體驗或安裝、測試自己的專案</small> |
 

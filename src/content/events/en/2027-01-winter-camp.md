@@ -3,7 +3,7 @@ title: "Swift Students Taiwan Camp 2027"
 date: 2027-01-26
 endDate: 2027-01-28
 location: "Apple Regional Training Center"
-summary: "A three-day in-person iOS workshop: talks, a hands-on workshop, an Exchange Workshop build day, and a final showcase."
+summary: "A three-day in-person iOS workshop: talks, a hands-on workshop, a Build & Exchange day, and a final showcase."
 registerUrl: "https://luma.com/0e5i8mmm"
 artwork: "asac-tw"
 tags: ["Camp"]
@@ -24,7 +24,7 @@ Three days of talks, hands-on building, and a final showcase — turn your idea 
 | 17:15 – 18:00 | Hands-on workshop: One Photo to 3D |
 | 18:00 – 18:15 | Day 2 briefing |
 
-## ![](/camps/asac/ww.checkins.webp) Day 2 · Wed, Jan 27 — Exchange Workshop
+## ![](/camps/asac/ww.checkins.webp) Day 2 · Wed, Jan 27 — Build &amp; Exchange
 
 | Time | Session |
 | --- | --- |
@@ -32,7 +32,7 @@ Three days of talks, hands-on building, and a final showcase — turn your idea 
 | 10:00 – 10:15 | Day 2 opening |
 | 10:15 – 12:00 | Workshop: Apple Vision Pro |
 | 12:00 – 13:30 | Lunch (on your own) |
-| 13:30 – 17:45 | Exchange Workshop: open building time, with mentors on hand |
+| 13:30 – 17:45 | Build &amp; Exchange: open building time, with mentors on hand |
 | 17:45 – 18:00 | Confirm Day 3 showcase lineup |
 | 18:00 – 20:30 | Venue stays open for anyone who wants to keep building (optional; dinner on your own; closes at 20:30)<br><small>Apple Vision Pro sessions can be booked to try the device or to install and test your own project</small> |
 
