@@ -16,7 +16,7 @@ Three days of talks, hands-on building, and a final showcase — turn your idea 
 | Time | Session |
 | --- | --- |
 | 12:00 – 13:00 | Doors open, check-in |
-| 13:00 – 13:30 | Opening: welcome, house rules, overview of the three days |
+| 13:00 – 13:30 | Opening |
 | 13:30 – 14:25 | Featured talk + Q&A |
 | 14:35 – 15:25 | Featured talk + Q&A |
 | 15:35 – 16:30 | Featured talk + Q&A |
