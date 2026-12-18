@@ -28,9 +28,9 @@ Anyone aged 13 or older can join. You don't need to be a student.
 | --- | --- |
 | 12:00 – 13:00 | Doors open, check-in |
 | 13:00 – 13:30 | Opening |
-| 13:30 – 14:15 | Featured talk + Q&A |
-| 14:25 – 15:15 | Featured talk + Q&A |
-| 15:25 – 16:20 | Featured talk + Q&A |
+| 13:30 – 14:15 | Featured session, to be announced |
+| 14:25 – 15:15 | Featured session, to be announced |
+| 15:25 – 16:20 | Featured session, to be announced |
 | 16:20 – 17:10 | Swift Student Challenge now allows 500 MB. Can a local model fit?! |
 | 17:10 – 18:00 | Astra is great but pricey, so we go hands-on with local AI models |
 | 18:00 – 18:15 | Day 2 briefing |
