@@ -1,7 +1,7 @@
 ---
 /**
- * Hand-drawn hero for the Asia Student App Challenge camp, built from the
- * artwork on appchallenge.asia/tw (Taipei 101 + globe + logo, rocket below).
+ * Hand-drawn hero for the camp, built from the artwork on appchallenge.asia/tw
+ * (Taipei 101 + globe, rocket below) with the camp's own wordmark on top.
  */
 interface Props {
   title: string;
@@ -19,7 +19,7 @@ const art = '/camps/asac';
   <div class="hero__art">
     <img class="hero__accessory" src={`${art}/tw.taipei101.webp`} alt="" aria-hidden="true" width="512" height="512" />
     <img class="hero__globe" src={`${art}/tw.globe.webp`} alt="" aria-hidden="true" width="512" height="512" />
-    <img class="hero__logo" src={`${art}/tw.logo.svg`} alt={logoAlt} width="556" height="460" />
+    <img class="hero__logo" src={`${art}/camp.logo.svg`} alt={logoAlt} width="556" height="460" />
   </div>
   <h1 class="hero__title">{title}</h1>
   <p class="hero__summary">{summary}</p>
