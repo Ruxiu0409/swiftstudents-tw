@@ -15,7 +15,7 @@ Three days of talks, hands-on building, and a final showcase — turn your idea 
 
 Anyone aged 13 or older can join. You don't need to be a student.
 
-## Event details
+## ![](/camps/asac/ww.submissions.webp) Event details
 
 - Dates: Tuesday, January 26 to Thursday, January 28, 2027
 - Venue: Apple Regional Training Center, Feng Chia University (No. 100, Wenhua Rd., Xitun District, Taichung)
