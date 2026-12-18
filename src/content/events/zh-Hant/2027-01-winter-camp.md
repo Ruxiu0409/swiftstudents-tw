@@ -21,7 +21,7 @@ tags: ["營隊"]
 | 14:25 – 15:15 | 主題講座＋Q&A |
 | 15:25 – 16:20 | 主題講座＋Q&A |
 | 16:20 – 17:10 | Swift Student Challenge 開放 500MB，本地模型終於可以塞進去了？！ |
-| 17:10 – 18:00 | Astra 很好用但好貴，沒錢只能用本地模型 Workshop |
+| 17:10 – 18:00 | Astra 很好用但好貴，沒錢只能用本地 AI 模型實戰 |
 | 18:00 – 18:15 | Day 2 Workshop 與實作說明 |
 
 ## ![](/camps/asac/ww.checkins.webp) Day 2｜1 月 27 日（三）Build &amp; Exchange

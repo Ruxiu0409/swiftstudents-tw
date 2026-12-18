@@ -21,7 +21,7 @@ Three days of talks, hands-on building, and a final showcase — turn your idea 
 | 14:25 – 15:15 | Featured talk + Q&A |
 | 15:25 – 16:20 | Featured talk + Q&A |
 | 16:20 – 17:10 | Swift Student Challenge now allows 500 MB. Can a local model finally fit?! |
-| 17:10 – 18:00 | “Astra is great but pricey, so we run local models” workshop |
+| 17:10 – 18:00 | Astra is great but pricey, so we go hands-on with local AI models |
 | 18:00 – 18:15 | Day 2 briefing |
 
 ## ![](/camps/asac/ww.checkins.webp) Day 2 · Wed, Jan 27 — Build &amp; Exchange
