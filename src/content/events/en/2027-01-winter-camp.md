@@ -11,6 +11,17 @@ tags: ["Camp"]
 
 Three days of talks, hands-on building, and a final showcase — turn your idea into an app alongside students from schools across Taiwan.
 
+## ![](/camps/asac/ww.graduationcap.webp) Who can join
+
+Anyone aged 13 or older can join. You don't need to be a student.
+
+## Event details
+
+- Dates: Tuesday, January 26 to Thursday, January 28, 2027
+- Venue: Apple Regional Training Center, Feng Chia University (No. 100, Wenhua Rd., Xitun District, Taichung)
+- Cost: Free
+- Registration: Fill in the form on the [Luma event page](https://luma.com/0e5i8mmm). The organizers review each application before confirming your spot.
+
 ## ![](/camps/asac/ww.kickoff.webp) Day 1 · Tue, Jan 26 — Talks & Workshop
 
 | Time | Session |
