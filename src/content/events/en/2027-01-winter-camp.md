@@ -34,14 +34,14 @@ Three days of talks, hands-on building, and a final showcase — turn your idea 
 | 12:00 – 13:30 | Lunch (on your own) |
 | 13:30 – 17:45 | Exchange Workshop: open building time, with mentors on hand |
 | 17:45 – 18:00 | Progress sharing, confirm Day 3 showcase lineup |
-| 18:00 – 20:30 | Venue stays open for anyone who wants to keep building (optional; dinner on your own; closes at 20:30). Apple Vision Pro sessions can be booked to try the device or to install and test your own project |
+| 18:00 – 20:30 | Venue stays open for anyone who wants to keep building (optional; dinner on your own; closes at 20:30)<br><small>Apple Vision Pro sessions can be booked to try the device or to install and test your own project</small> |
 
 ## ![](/camps/asac/ww.celebration.webp) Day 3 · Thu, Jan 28 — Showcase
 
 | Time | Session |
 | --- | --- |
 | 09:00 – 09:30 | Doors open, check-in |
-| 09:30 – 12:00 | Rehearsals. Apple Vision Pro sessions can be booked to try the device or to install and test your own project |
+| 09:30 – 12:00 | Rehearsals<br><small>Apple Vision Pro sessions can be booked to try the device or to install and test your own project</small> |
 | 12:00 – 13:30 | Lunch (on your own) |
 | 13:30 – 14:00 | Ceremony seating |
 | 14:00 – 16:30 | Project showcase |
