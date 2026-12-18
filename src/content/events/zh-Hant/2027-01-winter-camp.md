@@ -20,7 +20,8 @@ tags: ["營隊"]
 | 13:30 – 14:25 | 主題講座＋Q&A |
 | 14:35 – 15:25 | 主題講座＋Q&A |
 | 15:35 – 16:30 | 主題講座＋Q&A |
-| 16:30 – 18:00 | 動手做 Workshop：Local LLM on Mac |
+| 16:30 – 17:15 | 動手做 Workshop：Local LLM on Mac |
+| 17:15 – 18:00 | 動手做 Workshop：一張照片變 3D |
 | 18:00 – 18:15 | Day 2 Workshop 與實作說明 |
 
 ## ![](/camps/asac/ww.checkins.webp) Day 2｜1 月 27 日（三）Exchange Workshop

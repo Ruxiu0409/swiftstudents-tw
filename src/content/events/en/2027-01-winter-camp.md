@@ -20,7 +20,8 @@ Three days of talks, hands-on building, and a final showcase — turn your idea 
 | 13:30 – 14:25 | Featured talk + Q&A |
 | 14:35 – 15:25 | Featured talk + Q&A |
 | 15:35 – 16:30 | Featured talk + Q&A |
-| 16:30 – 18:00 | Hands-on workshop: Local LLM on Mac |
+| 16:30 – 17:15 | Hands-on workshop: Local LLM on Mac |
+| 17:15 – 18:00 | Hands-on workshop: One Photo to 3D |
 | 18:00 – 18:15 | Day 2 briefing |
 
 ## ![](/camps/asac/ww.checkins.webp) Day 2 · Wed, Jan 27 — Exchange Workshop
