@@ -44,7 +44,7 @@ Three days of talks, hands-on building, and a final showcase — turn your idea 
 | 09:30 – 12:00 | Rehearsals<br><small>Apple Vision Pro sessions can be booked to try the device or to install and test your own project</small> |
 | 12:00 – 13:30 | Lunch (on your own) |
 | 13:30 – 14:00 | Ceremony seating |
-| 14:00 – 16:30 | Project showcase |
+| 14:00 – 16:30 | Project showcase<br><small>A joint session with the Asia Student App Challenge: everyone presents together</small> |
 | 16:30 – 17:00 | Awards |
 | 17:00 – 17:30 | Closing, survey, group photo |
 
