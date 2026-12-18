@@ -42,18 +42,18 @@ Anyone aged 13 or older can join. You don't need to be a student.
 | --- | --- |
 | 09:30 – 10:00 | Doors open, check-in |
 | 10:00 – 10:15 | Day 2 opening |
-| 10:15 – 12:00 | Building spatial computing for Vision Pro with AI. How do you get an agent to understand what you want? |
+| 10:15 – 12:00 | ᯅ Building spatial computing for Vision Pro with AI. How do you get an agent to understand what you want? |
 | 12:00 – 13:30 | Lunch (on your own) |
 | 13:30 – 17:45 | Build &amp; Exchange: open building time, with mentors on hand |
 | 17:45 – 18:00 | Confirm Day 3 showcase lineup |
-| 18:00 – 20:30 | Venue stays open for anyone who wants to keep building (optional; dinner on your own; closes at 20:30)<br><small>Apple Vision Pro sessions can be booked to try the device or to install and test your own project</small> |
+| 18:00 – 20:30 | Venue stays open for anyone who wants to keep building (optional; dinner on your own; closes at 20:30)<br><small>ᯅ Apple Vision Pro sessions can be booked to try the device or to install and test your own project</small> |
 
 ## ![](/camps/asac/ww.celebration.webp) Day 3 · Thu, Jan 28 — Showcase
 
 | Time | Session |
 | --- | --- |
 | 09:00 – 09:30 | Doors open, check-in |
-| 09:30 – 12:00 | Rehearsals, open building time<br><small>Apple Vision Pro sessions can be booked to try the device or to install and test your own project</small> |
+| 09:30 – 12:00 | Rehearsals, open building time<br><small>ᯅ Apple Vision Pro sessions can be booked to try the device or to install and test your own project</small> |
 | 12:00 – 13:30 | Lunch (on your own) |
 | 13:30 – 14:00 | Ceremony seating |
 | 14:00 – 16:30 | Project showcase<br><small>A joint session with the Asia Student App Challenge: everyone presents together</small> |
