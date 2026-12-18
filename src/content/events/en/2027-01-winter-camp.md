@@ -52,3 +52,4 @@ Three days of talks, hands-on building, and a final showcase — turn your idea 
 
 - Meals are not provided on any day. Bring cash to order food on site, or buy your own.
 - Accommodation is not provided. If you're coming from out of town, please arrange your own; contact the organizers if you need help.
+- If you're under 18 and need meals or accommodation arranged, contact the organizers.
