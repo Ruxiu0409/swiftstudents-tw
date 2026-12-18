@@ -17,11 +17,11 @@ Three days of talks, hands-on building, and a final showcase — turn your idea 
 | --- | --- |
 | 12:00 – 13:00 | Doors open, check-in |
 | 13:00 – 13:30 | Opening |
-| 13:30 – 14:25 | Featured talk + Q&A |
-| 14:35 – 15:25 | Featured talk + Q&A |
-| 15:35 – 16:30 | Featured talk + Q&A |
-| 16:30 – 17:15 | Hands-on workshop: Add AI to your app with the Mac's built-in model |
-| 17:15 – 18:00 | Hands-on workshop: AI without burning tokens, one photo to 3D |
+| 13:30 – 14:15 | Featured talk + Q&A |
+| 14:25 – 15:15 | Featured talk + Q&A |
+| 15:25 – 16:20 | Featured talk + Q&A |
+| 16:20 – 17:10 | Hands-on workshop: Add AI to your app with the Mac's built-in model |
+| 17:10 – 18:00 | Hands-on workshop: AI without burning tokens, one photo to 3D |
 | 18:00 – 18:15 | Day 2 briefing |
 
 ## ![](/camps/asac/ww.checkins.webp) Day 2 · Wed, Jan 27 — Build &amp; Exchange
