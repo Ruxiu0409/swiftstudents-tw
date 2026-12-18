@@ -33,7 +33,7 @@ tags: ["營隊"]
 | 10:15 – 12:00 | Workshop：Apple Vision Pro |
 | 12:00 – 13:30 | 午餐（自理） |
 | 13:30 – 17:45 | Exchange Workshop：自由實作，可找助教或顧問諮詢 |
-| 17:45 – 18:00 | 進度分享、確認 Day 3 發表名單與順序 |
+| 17:45 – 18:00 | 確認 Day 3 發表名單與順序 |
 | 18:00 – 20:30 | 場地開放，可留下來繼續做（自由參加，晚餐自理，最晚到 20:30）<br><small>可預約 Apple Vision Pro，體驗或安裝、測試自己的專案</small> |
 
 ## ![](/camps/asac/ww.celebration.webp) Day 3｜1 月 28 日（四）成果發表

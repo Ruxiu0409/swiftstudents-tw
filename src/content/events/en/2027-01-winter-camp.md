@@ -33,7 +33,7 @@ Three days of talks, hands-on building, and a final showcase — turn your idea 
 | 10:15 – 12:00 | Workshop: Apple Vision Pro |
 | 12:00 – 13:30 | Lunch (on your own) |
 | 13:30 – 17:45 | Exchange Workshop: open building time, with mentors on hand |
-| 17:45 – 18:00 | Progress sharing, confirm Day 3 showcase lineup |
+| 17:45 – 18:00 | Confirm Day 3 showcase lineup |
 | 18:00 – 20:30 | Venue stays open for anyone who wants to keep building (optional; dinner on your own; closes at 20:30)<br><small>Apple Vision Pro sessions can be booked to try the device or to install and test your own project</small> |
 
 ## ![](/camps/asac/ww.celebration.webp) Day 3 · Thu, Jan 28 — Showcase
