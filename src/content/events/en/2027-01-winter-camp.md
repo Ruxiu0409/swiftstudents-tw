@@ -12,6 +12,8 @@ tags: ["Camp"]
 
 Three days of talks, hands-on building, and a final showcase — turn your idea into an app alongside students from schools across Taiwan.
 
+We run this camp because we want more people to win the Swift Student Challenge.
+
 ## ![](/camps/asac/ww.graduationcap.webp) Who can join
 
 Anyone aged 13 or older can join. You don't need to be a student.

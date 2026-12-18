@@ -12,6 +12,8 @@ tags: ["營隊"]
 
 三天從聽講、動手做到上台發表，和來自各校的同學一起把點子做成 App。
 
+我們辦這個營隊，是希望讓更多人在 Swift Student Challenge 獲獎。
+
 ## ![](/camps/asac/ww.graduationcap.webp) 參加對象
 
 年滿 13 歲即可參加，不限學生身分。
